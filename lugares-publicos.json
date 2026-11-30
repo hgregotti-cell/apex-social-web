@@ -1,6 +1,6 @@
 {
   "source": "Cloudflare-D1",
-  "exportedAt": "2026-11-30T08:11:48.023199Z",
+  "exportedAt": "2026-11-30T15:52:56.513644Z",
   "count": 13,
   "sites": [
     {
@@ -80,7 +80,7 @@
     {
       "type": "takeoff",
       "id": "arriba_curbita_ok",
-      "name": "Arriba de la Curbita",
+      "name": "Arriba de la Curvita",
       "lat": -42.85919,
       "lon": -71.27371,
       "windFromDirections": [
