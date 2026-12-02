@@ -1,6 +1,6 @@
 {
   "source": "Cloudflare-D1",
-  "exportedAt": "2026-12-02T08:57:47.460685Z",
+  "exportedAt": "2026-12-02T11:50:41.925823Z",
   "count": 13,
   "sites": [
     {
@@ -203,17 +203,20 @@
       "notes": ""
     },
     {
+      "type": "takeoff",
       "id": "roberts",
       "name": "Roberts",
       "lat": -43.00323,
       "lon": -71.41127,
       "windFromDirections": [
+        0,
+        22.5,
         45,
         67.5,
         90
       ],
-      "maxWind": 30,
-      "maxGust": 35,
+      "maxWind": 20,
+      "maxGust": 30,
       "tolerance": 30,
       "notes": ""
     },
