@@ -1,7 +1,7 @@
 {
   "source": "Cloudflare-D1",
-  "exportedAt": "2026-12-13T00:02:22.883576Z",
-  "count": 13,
+  "exportedAt": "2026-12-13T01:17:02.322622Z",
+  "count": 14,
   "sites": [
     {
       "type": "landing",
@@ -171,6 +171,35 @@
       ],
       "maxWind": 30,
       "maxGust": 35,
+      "tolerance": 30,
+      "notes": ""
+    },
+    {
+      "type": "takeoff",
+      "id": "site_mxl5lf35",
+      "name": "Natal",
+      "lat": -5.78287,
+      "lon": -35.192127,
+      "windFromDirections": [
+        0,
+        22.5,
+        45,
+        67.5,
+        90,
+        112.5,
+        135,
+        157.5,
+        180,
+        202.5,
+        225,
+        247.5,
+        270,
+        292.5,
+        315,
+        337.5
+      ],
+      "maxWind": 25,
+      "maxGust": 30,
       "tolerance": 30,
       "notes": ""
     },
